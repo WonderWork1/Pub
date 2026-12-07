@@ -1,1 +1,19 @@
 |MACLeG|PYu55_Last_u55
+{"Name": "ℛiᴍi", "Nick": "ℛiᴍi", "Message": "", "Update": "55", "DevID": "5CD2D0C99B227FBF8A91BB90E6", "Expire": "01-Jan-2027", "Expired": "", "ShowX": "FULL", "Device": "Studio Eᴍᴜʟᴀᴛᴏʀ", "FullPackage": "YES", "MCombo": ["MC/MC0", "MC/MC1", "MC/MC2", "MC/MC3", "MC/MC4", "MC/MC05"], "OCombo": "-0-1-2-3-4-05-", "OProxi": "-H-4-5-", "Blocked": "", "UMod": ""}
+====================================================================
+############-INFORMATION-############
+-Name_|Name into the welcome screen|_
+-Nick_|Name into the file text|_
+-Message_|Notify user for a Update|_
+-Update_|Update which will run the user|_
+-DevID_|Device KEY for the Activation Server|_
+-Expire_|Expiration date of Licence 01-Jan-2028|_
+-Expired_|("Expired": "") or Expired ("Expired": "EXPIRED")|_
+-Device_|Automatic Device name show up at welcome screen|_
+-FullPackage_|("FullPackage": "") or ("FullPackage": "YES")|_
+-UCombo_|["UP1.txt", "UP2.txt", "UP3.txt", "UP4.txt"]|_
+-OCombo_|("OCombo": "") or ("OCombo": "-1-2-3-4-")|_
+-OProxi_|("OProxi": "") or ("OProxi": "-H-4-5-")|_
+-Blocked_|("Blocked": "") or ("Blocked": "YES")|_
+-UMod_|("UMod": "") or ("UMod": "lib.txt,lib")|_
+====================================================================
