@@ -1,14 +1,15 @@
 |MACLeG|PYu55_Last_u55
-#########################-USERS-#########################
+#####################-ACTIVE-USERS-######################
 {"Name": "JɪGᴇɴ", "Nick": "𝕵𝖎𝖌𝖊𝖓", "Message": "", "Update": "55", "DevID": "C4BBB61266238088A3BD10FB47", "Expire": "01-Jan-2028", "Expired": "", "Device": "", "ShowX": "FULL", "Package": "FULL", "MCombo": ["MC/MC0", "MC/MC1", "MC/MC2", "MC/MC3", "MC/MC4", "MC/MC05"], "OCombo": "-0-1-2-3-4-05-", "OProxi": "-H-4-5-", "Blocked": "", "UMod": ""}
 {"Name": "Fɪᴋᴏ", "Nick": "🄵🄸🄺🅾️", "Message": "", "Update": "55", "DevID": "81CE37F87A2C61CF51DE66E901", "Expire": "01-Jan-2028", "Expired": "", "Device": "", "ShowX": "FULL", "Package": "FULL", "MCombo": ["MC/MC0", "MC/MC1", "MC/MC2", "MC/MC3", "MC/MC4", "MC/MC05"], "OCombo": "-0-1-2-3-4-05-", "OProxi": "-H-4-5-", "Blocked": "", "UMod": ""}
-#########################-RIMI-##########################
+#####################-EXPIRED-USERS-#####################
+#########################-TESTS-#########################
 {"Name": "ℛiᴍi", "Nick": "ℛiᴍi", "Message": "", "Update": "55", "DevID": "5CD2D0C99B227FBF8A91BB90E6", "Expire": "01-Jan-2027", "Expired": "", "Device": "Studio Eᴍᴜʟᴀᴛᴏʀ", "ShowX": "FULL", "Package": "FULL", "MCombo": ["MC/MC0", "MC/MC1", "MC/MC2", "MC/MC3", "MC/MC4", "MC/MC05"], "OCombo": "-0-1-2-3-4-05-", "OProxi": "-H-4-5-", "Blocked": "", "UMod": ""}
-==========================================================
+#######################-COMMANDS-########################
 CLURLS="nginx.org|nginx.com|cloudflare.com|cloudflare.org"
 STKPAS="213.176.3.155|45.12.1.14|EXAMPLE_for_server_load"
 CCPAS="EXAMPLE|EXAMPLE_for_c_portal"
-############-INFORMATION-############
+#########################-INFO-##########################
 -Name_|Name into the welcome screen|_
 -Nick_|Name into the file text|_
 -Message_|Notify user for a Update|_
@@ -24,4 +25,4 @@ CCPAS="EXAMPLE|EXAMPLE_for_c_portal"
 -OProxi_|("OProxi": "") or ("OProxi": "-H-4-5-")|_
 -Blocked_|("Blocked": "") or ("Blocked": "YES")|_
 -UMod_|("UMod": "") or ("UMod": "lib.txt,lib")|_
-==========================================================
+=========================================================
