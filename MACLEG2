@@ -12,7 +12,6 @@ CCPAS="EXAMPLE|EXAMPLE_for_c_portal"
 #########################-INFO-##########################
 -Name_|Name into the welcome screen|_
 -Nick_|Name into the file text|_
--Message_|"    ☛ NEW MAC UPDATE [59] IS OUT ☚  " = Notify user for a Update|_
 -Update_|Update which will run the user|_
 -DevID_|Device KEY for the Activation Server|_
 -Expire_|Expiration date of Licence 01-Jan-2028|_
@@ -25,4 +24,5 @@ CCPAS="EXAMPLE|EXAMPLE_for_c_portal"
 -OProxi_|("OProxi": "") or ("OProxi": "-H-4-5-")|_
 -Blocked_|("Blocked": "") or ("Blocked": "YES")|_
 -UMod_|("UMod": "") or ("UMod": "lib.txt,lib")|_
+-Message_|"    ☛ NEW MAC UPDATE [59] IS OUT ☚  " = Notify user for a Update|_
 =========================================================
